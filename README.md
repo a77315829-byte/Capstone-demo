@@ -1,6 +1,8 @@
 # ANTITUDE 초기 프로토타입
 
-**STOTRA 기반 화면과 Python 시뮬레이터 연동을 탐색한 초기 버전**
+**투자 학습 화면에 Python 시뮬레이터를 연결하는 방법을 실험했습니다.**
+
+[현재 ANTITUDE 코드](https://github.com/a77315829-byte/Capstone-ver0.1) · [투자 판단 학습 데모](https://antitude.wjddn5829.chatgpt.site/)
 
 ![코드 기준 처리 흐름](docs/portfolio/architecture.png)
 
